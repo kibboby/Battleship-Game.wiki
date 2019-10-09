@@ -1,8 +1,8 @@
 1. Shortest amount of time game have been completed
 --------------------------------------------------------------
-### 1. High scores of players
-   - Records the highscore of players each game and display the Highest Score they have. Scores will be 
-     calculated based on how many times they hit a ship.
+### 1. Explosion Sound when a ship is hit
+   - Explosion sound should be made when an enemy ship is being hit, or when the player's ship is being hit 
+     as a way to let the players know that they have been attacked.
 ### 2. Ranking Board of Players
    - Based on the highscore of the players, they get be ranked according to their high score in a score 
      board. 
