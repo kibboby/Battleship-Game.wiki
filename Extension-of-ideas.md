@@ -9,7 +9,16 @@
    - The ways of arrange the ships order is not so user friendly, players might get confused as to how to 
      change the ship's order into their liking. 
 
-### 5. Display player's ranking during the game
+### 5. Exit to Main Menu button
+   - An exit to main menu button should be displayed in the game, if a player were to make a mistake and 
+     wish to rearrange the order of the ship, he/she does not have not completely close the game and start 
+     the entire game again. 
 
 ### 6. Main Menu 
-Display the Main Menu in the middle of the page so user can easily notice and ease them in navigating through the application
+   - Display the Main Menu in the middle of the page with bigger fonts so user can easily notice and ease 
+     them in navigating 
+     through the application
+
+### 7. Timer
+   - Each player should be give a timer to make a move during their turn, so they other player does not 
+     have to wait too long for the opponent to make a move. 
