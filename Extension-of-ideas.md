@@ -11,4 +11,8 @@
 ### 4. Improve the ways of arrange the ships order
    - The ways of arrange the ships order is not so user friendly, players might get confused as to how to 
      change the ship's order into their liking. 
+
 ### 5. Display player's ranking during the game
+
+### 6. Main Menu 
+Display the Main Menu in the middle of the page so user can easily notice and ease them in navigating through the application
