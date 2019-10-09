@@ -5,3 +5,4 @@
 * Conversion.Int is replaced with Convert.ToInt32 in DeploymentController class.
 * Switch case statement is replaced with if else statement in UtilityFunction class.
 * The TileView this methods which uses in UtiltyFunctions is replaced with TileView Item methods.
+* Most of the methods which are implemented in its own classes and called in different classes is added with its own classes.
