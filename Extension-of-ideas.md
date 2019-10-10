@@ -15,6 +15,6 @@
      them in navigating 
      through the application
 
-### 5. Timer
+### 5. Turn Timer
    - Each player should be give a timer to make a move during their turn, so they other player does not 
      have to wait too long for the opponent to make a move. 
